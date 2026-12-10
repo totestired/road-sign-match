@@ -7,7 +7,7 @@ import webbrowser
 from pathlib import Path
 
 PORT = 8000
-DIRECTORY = "www"
+DIRECTORY = "docs"
 
 class HTTPRequestHandler(SimpleHTTPRequestHandler):
     def end_headers(self):

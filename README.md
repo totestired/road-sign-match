@@ -9,11 +9,17 @@ Built with [KAPLAY](https://kaplayjs.com/) for BTEC Unit 14.
 2. Run `python run.py` (or `python3 run.py`).
 3. Your browser opens at http://localhost:8000. Press **Start**.
 
-The game code lives in `www/script/game.js`.
-Images go in `www/sprites/` and sounds in `www/sounds/`.
+The game code lives in `docs/script/game.js`.
+Images go in `docs/sprites/` and sounds in `docs/sounds/`.
 
 ## Credits
 
 All emoji graphics are from [OpenMoji](https://openmoji.org/), the open-source emoji
 and icon project, licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Playing it online
+
+The game is published with GitHub Pages from the `docs/` folder.
+(The teacher's skeleton called this folder `www/`. It was renamed to `docs/`
+because that is the folder GitHub Pages can publish.)
