@@ -10,3 +10,12 @@ kaplay({
 
 // TASK 1: load a road sign emoji and put it on the screen.
 // See README.md for the steps.
+
+loadSprite("stop sign" , "sprites/stop.png");
+
+const sign = add([
+  
+  sprite("stop sign"),
+  pos(100,100),
+  scale(0.5),
+]);
