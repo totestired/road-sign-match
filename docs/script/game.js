@@ -12,10 +12,23 @@ kaplay({
 // See README.md for the steps.
 
 loadSprite("stop sign" , "sprites/stop.png");
+loadSprite("no entry", "sprites/noentry.png");
+loadSprite("children crossing", "sprites/children.png");
+loadSprite("warning", "sprites/warning.png");
+loadSprite("no bicycles", "sprites/nobike.png");
 
-const sign = add([
-  
-  sprite("stop sign"),
-  pos(100,100),
-  scale(0.5),
-]);
+const signs = [
+  "stop sign",
+  "no entry",
+  "children crossing",
+  "warning",
+  "no bicycles"
+];
+
+for (let i = 0; i < signs.length; i++) {
+  add([
+    sprite(signs[i]),
+    pos(i * 150, 50),
+    scale(0.15),
+  ]);
+}
