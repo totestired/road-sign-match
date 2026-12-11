@@ -17,6 +17,8 @@ loadSprite("children crossing", "sprites/children.png");
 loadSprite("warning", "sprites/warning.png");
 loadSprite("no bicycles", "sprites/nobike.png");
 
+let selected = null;
+
 const signs = [
   "stop sign",
   "no entry",
@@ -35,8 +37,13 @@ for (let x = 0; x < 8; x++) {
     anchor("center"),
   ]);
   tile.onClick(() => {
+    if (selected !== null) {
+      selected.scaleTo(0.05)
+    }
     tile.scaleTo(0.1)
+    selected = tile;
   })
 }
 }
+
 
