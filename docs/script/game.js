@@ -25,10 +25,11 @@ const signs = [
   "no bicycles"
 ];
 
-for (let i = 0; i < signs.length; i++) {
+for (let x = 0; x < 8; x++) {
+  for (let y = 0; y < 8; y++)
   add([
-    sprite(signs[i]),
-    pos(i * 150, 50),
-    scale(0.15),
+    sprite(choose(signs)),
+    pos(x * 40 + 160, y * 40 + 80),
+    scale(0.05),
   ]);
 }
