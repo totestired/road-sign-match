@@ -26,10 +26,17 @@ const signs = [
 ];
 
 for (let x = 0; x < 8; x++) {
-  for (let y = 0; y < 8; y++)
-  add([
+  for (let y = 0; y < 8; y++) {
+  const tile = add([
     sprite(choose(signs)),
     pos(x * 40 + 160, y * 40 + 80),
     scale(0.05),
+    area(),
+    anchor("center"),
   ]);
+  tile.onClick(() => {
+    tile.scaleTo(0.1)
+  })
 }
+}
+
